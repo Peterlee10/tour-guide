@@ -1,0 +1,493 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Popular Packages </title>
+    <link rel="stylesheet" href="./css/destination.css" />
+    <link rel="shortcut icon" href="./assets/images/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+     <div id="pageContent">
+    <!---desktop navigation bar starts-->
+<nav class="desktop-nav">
+    <a href="index.html">
+    <div id="logo">
+        <img src="./assets/images/blackLogo.svg" alt="logo">
+    </div>
+    </a>
+    <div>
+        <ul id="link-wrapper">
+            <li><a href="index.html" class="nav-link">Home🏠</a></li>
+            <li><a href="about.html" class="nav-link">About Us</a></li>
+            <li><a href="destination.html" class="nav-link active">Popular Destination</a></li>
+            <li><a href="/index.html#sectionCard" class="nav-link">Our Packages</a></li>
+            <li><a href="#footerDiv" class="nav-link">Help?</a></li>
+        </ul>
+    </div>
+
+    <div id="signin-btn">
+         <button id="signin">Sign In</button>
+    </div>
+</nav>  
+<!---desktop navigation bar ends-->
+
+
+<!---mobile navigation bar starts-->
+<nav class="mobile-navigation">
+    <div class="mobile-nav">
+       <a href="index.html">
+    <div id="logo">
+        <img src="./assets/images/blackLogo.svg" alt="logo">
+    </div>
+    </a>
+    <div id="hamburger">
+<i class="fa-solid fa-bars"></i> 
+
+</div>
+    </div>
+    <ul class="mobileList">
+            <li><a href="index.html" class="mobilenav_Link">Home🏠</a></li>
+            <li><a href="about.html" class="mobilenav_Link">About Us</a></li>
+            <li><a href="destination.html" class="mobilenav_Link active">Popular Destination</a></li>
+            <li><a href="/index.html#sectionCardd" class="mobilenav_Link">Our Packages</a></li>
+            <li><a href="#footerDiv" class="mobilenav_Link">Help?</a></li>
+               <div id="signin-btn">
+         <button id="signinMobile">Sign In</button>
+    </div>
+        </ul>
+</nav>
+<!---mobile navigation bar ends-->
+
+<div class="destination-location">
+    <div class="">
+        <h2>Things to do in London</h2>
+       <i id="destinationResults"></i>
+    </div>
+
+    <!-- <div class="sort">
+        <label for="sort"> Sort by:</label>
+        <select name="sort" id="sort">
+            <option value="Popularity">Popularity</option>
+            <option value="Location"> Location</option>
+            <option value="Number">Number</option>
+        </select>
+    </div> -->
+</div>
+
+
+
+<div class="innerLocation">
+
+    <div class="formDivs">
+    <div class="availabilityDiv">
+        <div class="availabilityText">
+            <h3>Availability</h3>
+        </div>
+        <div class="availabiltyForm">
+            <form action="" id="availabilityForm">
+            <label for="from">From</label>
+            <input type="date" id="fromDateInput" >
+
+            <label for="to">To</label>
+            <input type="date" id="toDateInput">
+
+            <button type="submit" id="availabilitySubmit">Check Availability</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="themeDiv">
+        <div class="themeText">
+            <h3>Themes</h3>
+        </div>
+
+        <div class="themeSelect">
+
+            <div class="">
+            <input type="radio" id="waterTheme" name="activity">
+            <label for="water activities">Water Activities</label>
+            </div>
+         
+            <div class="">
+            <input type="radio" id="riverTheme" name="activity">
+            <label for="river activities">River Activities</label>
+            </div>
+
+            <div class="">
+            <input type="radio" id="foodTheme" name="activity">
+            <label for="food activities">Special Foods</label>
+            </div>
+
+            
+
+            <!-- <a href="">Show more destinations</a> -->
+
+        </div>
+    </div>
+
+    <!-- <div class="durationDiv">
+        <div class="durationText">
+            <h3>Duration</h3>
+        </div>
+
+        <div class="durationSelect">
+
+            <div class="">
+            <input type="checkbox">
+            <label for="0-3 hours">0-3 hours</label>
+            </div>
+         
+            <div class="">
+            <input type="checkbox">
+            <label for="3-5 hours">3-5 hours</label>
+            </div>
+
+            <div class="">
+            <input type="checkbox">
+            <label for="5-7 hours">5-7 hours</label>
+            </div>
+
+            <div class="">
+            <input type="checkbox">
+            <label for="Full day (7+ hours)">Full day (7+ hours)</label>
+            </div>
+
+            <div class="">
+            <input type="checkbox">
+            <label for="Multi-day">Multi-day</label>
+            </div>
+
+        </div>
+    </div> -->
+
+    <div class="destinationDiv">
+        <div class="destinationText">
+            <h3>Destination</h3>
+        </div>
+
+        <div class="destinationSelect">
+
+            <div class="">
+            <input type="radio" name="destination" id="newYork">
+            <label for="New York">New York</label>
+            </div>
+         
+            <div class="">
+            <input type="radio" name="destination" id="carlifonia">
+            <label for="Carlifonia">California</label>
+            </div>
+
+            <div class="">
+            <input type="radio" name="destination" id="alaska"> 
+            <label for="Alaska">Alaska</label>
+            </div>
+
+            <div class="">
+            <input type="radio" name="destination" id="sidney">
+            <label for="Sidney">Sidney</label>
+            </div>
+
+            <div class="">
+            <input type="radio" name="destination" id="dubia">
+            <label for="Dubia">Dubia</label>
+            </div>
+
+            <div class="">
+            <input type="radio" name="destination" id="london">
+            <label for="London">London</label>
+            </div>
+
+             <div class="">
+            <input type="radio" name="destination" id="nigeria">
+            <label for="Nigeria">Nigeria</label>
+            </div>
+
+            <!-- <a href="">Show more destinations</a> -->
+        </div>
+    </div>
+
+
+    </div>
+
+    <div id="destinationContainer">
+        
+    </div>
+
+    
+</div>
+
+ <div class="specialContainer">
+    <h2>Outside The City Special</h2>
+
+    <div class="special_first_heading">
+        <div class="waterHeadingDiv">
+            <p>Water Activities</p>
+        </div>
+    <div class="carouselIcons">
+    <i class="fa-solid fa-chevron-left" id="scrollRight"></i>
+    <i class="fa-solid fa-chevron-right" id="scrollLeft"></i>
+ </div>
+
+        
+    </div>
+</div> 
+
+  <div id="specialContainerCards">
+        
+    </div> 
+
+
+<!-- special foods container -->
+
+    <div class="specialFoodsContainer">
+
+    <div class="special_foods_heading">
+        <div class="foodsHeadingDiv">
+            <p>Special Foods</p>
+        </div>
+    <div class="carouselIcons">
+    <i class="fa-solid fa-chevron-left" id="foodscrollLeft"></i>
+    <i class="fa-solid fa-chevron-right" id="foodscrollRight"></i>
+ </div>
+
+        
+    </div>
+</div>
+
+  <div id="specialFoodsContainerCards">
+        
+    </div> 
+
+     <!-- river activities container -->
+
+ <div class="riverActivityContainer">
+
+    <div class="river_activity_heading">
+        <div class="riverHeadingDiv">
+            <p>River Activity</p>
+        </div>
+    <div class="carouselIcons">
+    <i class="fa-solid fa-chevron-left" id="riverscrollLeft"></i>
+    <i class="fa-solid fa-chevron-right" id="riverscrollRight"></i>
+ </div>
+
+        
+    </div>
+</div> 
+
+ <div id="riverContainerCards">
+        
+    </div> 
+
+
+  <section id="gallery" data-aos="zoom-out-right">
+  
+    <div class="galleryInfo">
+        <div class="galleryText">
+            <h1>From the Gallery</h1>
+            <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. 
+                Velit officia consequat duis enim velit mollit</p>
+        </div>
+        <div class="galleryBtn">
+            <button>View all images</button>
+        </div>
+    </div>
+
+    <div class="galleryPictures">
+        <img src="./assets/images/gallery1.png" alt="gallery picture 1" >
+        <img src="./assets/images/gallery2.png" alt="gallery picture 2" >
+        <img src="./assets/images/gallery3.png" alt="gallery picture 3">
+        <img src="./assets/images/gallery4.png" alt="gallery picture 4">
+        <img src="./assets/images/gallery5.png" alt="gallery picture 5">
+        <img src="./assets/images/gallery6.png" alt=" gallery picture 6">
+        <img src="./assets/images/gallery7.png" alt="gallery picture 7">
+        <img src="./assets/images/gallery8.png" alt="gallery picture 8">
+    </div>
+ </section> 
+
+  <section id="stories" data-aos="zoom-out-up">
+  
+    <div class="storyInfo">
+        <div class="storyText">
+            <h1>Latest Stories</h1>
+            <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. 
+                Velit officia consequat duis enim velit mollit</p>
+        </div>
+        <div class="storyBtn">
+            <button>View all Post</button>
+        </div>
+    </div>
+
+    <div id="post">
+       
+    </div>
+ </section> 
+
+
+
+
+ <footer>
+    <div class="footerDiv" id="footerDiv">
+    <div class="div1">
+        <label for="Location">Location</label>
+        <select name="Language" id="language">
+              <option value="Location" disabled selected>Location</option>
+            <option value="LONDON">LONDON(UK)</option>
+              <option value="NIGERIA(NG)">NIGERIA(NG)</option>
+        </select>
+
+     <label for="currency">Currency</label>
+        <select name="currency" id="currency">
+            <option value="Currency" disabled selected>Currency</option>
+            <option value="US DOLLAR($)">US DOLLAR($)</option>
+            <option value="NAIRA($)">NAIRA($)</option>
+        </select>
+
+    </div>
+
+    <div class="div2">
+        <h5>Comapany</h5>
+        <a href="/">About Us</a>
+        <a href="/">Blog</a>
+        <a href="/">Press Room</a>
+        <a href="/">Careers</a>
+
+
+    </div>
+
+    <div class="div3">
+          <h5>Help</h5>
+        <a href="/">Contact Us</a>
+        <a href="/">FaQs</a>
+        <a href="/">Terms and Conditions</a>
+        <a href="/">Privacy Policy</a>
+        <a href="/">Sitemap</a>
+    </div>
+
+    <div class="div4">
+        <h5>Payment methods possible</h5>
+        <div class="payment_options">
+            <img src="./assets/images/mastercard.png" alt="mastercard">
+            <img src="./assets/images/bitpay.png" alt="bitpay" >
+            <img src="./assets/images/visa.png" alt="visa" >
+            <img src="./assets/images/americanexpress.png" alt="Express">
+            <img src="./assets/images/discover.png" alt="discover" >
+            <img src="./assets/images/sofort.png" alt="sofort" >
+            <img src="./assets/images/gpay.png" alt="gpay">
+            <img src="./assets/images/applepay.png" alt="applepay" >
+            <img src="./assets/images/paypal.png" alt="paypal">
+            <img src="./assets/images/maestro.png" alt="maestro">
+        </div>
+        <h5>Company</h5>
+        <a href="/">Become a Tour guide for Us</a>
+
+    </div>
+    </div>
+<div class="copyright">
+    <div class="copyrightText">
+<p>&copy; Copyright 2025 Tour Guide. Peter-Lee😎 All Rights Reserved</p>
+    </div>
+
+    <div class="social_Icons">
+        <img src="./assets/images/facebook.png" alt="facebook" >
+        <img src="./assets/images/twitter.png" alt="twitter">
+        <img src="./assets/images/instagram.png" alt="instagram" >
+        <img src="./assets/images/pinterest.png" alt="pinterest">
+
+    </div>
+</div>
+ </footer>
+</div>
+    
+<div class="signin" id="signinForm">
+                <div class="login-form">
+                    <div class="close">
+                        <i class="fa-regular fa-x" id="closeBtn"></i>
+                    </div>
+                    <div class="infoText">
+                    <h1>Login into your account</h1>
+              
+                    </div>
+                    <form action="" id="loginForm">
+                        <input type="email" placeholder="Enter your email address" id="email-input" >
+                        <input type="password" placeholder="Enter your password" id="password-input">
+                      
+                            <p id="error-signin"></p>
+                      
+                        <input id="submitSignin" class="signinSubmit" type="submit" value="Sign in">
+
+                        <!-- <button class="google-signin">
+                            <img src="./assets/images/google.png" alt="google">
+                            <p>Sign in with google</p>
+                        </button>
+
+                        <button class="facebook-signin">
+                            <img src="./assets/images/facebook.png" alt="facebook">
+                            <p>Sign in with facebook</p>
+                        </button> -->
+
+                        <div class="redirect-login">
+                            <p>Don't have an account?</p>
+                            <a href="" id="signUpLink">Sign up</a>
+                        </div>
+                    </form>
+                </div>
+
+    </div>
+
+
+<!-- sign up form -->
+ <div class="signup" id="signupForm">
+                <div class="register-form">
+                    <div class="close">
+                    <i class="fa-regular fa-x" id="closeBtn2"> </i>
+                    </div>
+                     <div class="infoText">
+                    <h1>Create an account</h1>
+                    </div>
+                    <form action="" id="registerForm">
+                        <input type="text" placeholder="Enter Your firstname" id="firstname-input">
+                        <input type="text" placeholder="Enter your lastname" id="lastname-input">
+                        <input type="email" placeholder="Enter your email address" id="email-signup">
+                        <input type="password" placeholder="Enter your password" id="password-signup">
+                        <input id="submit" class="signupSubmit" type="submit" value="Sign Up">
+                               <p id="error-signup"></p>
+
+                        <!-- <button class="google-signup">
+                            <img src="./assets/images/google.png" alt="google">
+                            <p>Sign up with google</p>
+                        </button>
+
+                        <button class="facebook-signup">
+                            <img src="./assets/images/facebook.png" alt="facebook">
+                            <p>Sign up with facebook</p>
+                        </button> -->
+
+                        <div class="redirect-signup">
+                            <p>Already have an account?</p>
+                            <a href="" id="signinLink">Log in</a>
+                        </div>
+                    </form>
+                </div>
+
+</div>
+
+
+
+    <script src="./js/destination.js"></script>
+
+     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+  AOS.init({
+
+      once: true,
+    duration: 800
+  });
+
+</script>
+</body>
+</html>

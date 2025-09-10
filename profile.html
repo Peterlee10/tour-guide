@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Page</title>
+    <link rel="shortcut icon" href="./assets/images/logo.svg" type="image/svg+xml" />
+
+    <link rel="stylesheet" href="./css/profile.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+     <div id="pageContent">
+    <!---desktop navigation bar starts-->
+<nav class="desktop-nav">
+   <a href="index.html">
+    <div id="logo">
+        <img src="./assets/images/blackLogo.svg" alt="logo">
+    </div>
+    </a>
+
+    <div>
+        <ul id="link-wrapper">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About Us</a></li>
+            <li><a href="destination.html" class="nav-link">Popular Destination</a></li>
+            <li><a href="index.html#sectionCard" class="nav-link">Our Packages</a></li>
+            <li><a href="#footerDiv" class="nav-link">Help?</a></li>
+        </ul>
+    </div>
+
+
+</nav>  
+<!---desktop navigation bar ends-->
+
+
+
+<!---mobile navigation bar starts-->
+<nav class="mobile-navigation">
+    <div class="mobile-nav">
+      <a href="index.html">
+    <div id="logo">
+        <img src="./assets/images/blackLogo.svg" alt="logo">
+    </div>
+    </a>
+    <div id="hamburger">
+<i class="fa-solid fa-bars"></i> 
+
+</div>
+    </div>
+    <ul class="mobileList">
+            <li><a href="index.html" class="mobilenav_Link">Home🏠</a></li>
+            <li><a href="about.html" class="mobilenav_Link">About Us</a></li>
+            <li><a href="destination.html" class="mobilenav_Link">Popular Destination</a></li>
+            <li><a href="#sectionCard" class="mobilenav_Link">Our Packages</a></li>
+            <li><a href="#footerDiv" class="mobilenav_Link">Help</a></li>
+        </ul>
+</nav>
+<!---mobile navigation bar starts-->
+
+<div class="profileText">
+    <h3>My Profile</h3>
+    <div class="Profile-redirect">
+        <a href="/index.html">Home</a>
+        <a href="profile.html">/My Profile</a>
+    </div>
+</div>
+
+<div class="profile_Overlay">
+
+<div class="profileBg">
+<div class="profile-Box">
+<div class="profileLinks">
+ <div class="profile-pic">
+  <img id="profileImage" src="./assets/images/profile.png" alt="Profile Picture">
+  <label for="uploadImg"> <img src="./assets/images/edit.png"/></label>
+  <input type="file" id="uploadImg" accept="image.jpg, image/png, image/jpeg">
+
+ 
+</div>
+<div id="profileName">
+</div> 
+
+<div class="ProfileLocate">
+    <div class="locateDiv1">
+        <img src="./assets/images/location.png" alt="location" />
+        <p id="location">location</p>
+    </div>
+
+    <div class="locateDiv2">
+        <img src="./assets/images/birthday.png" alt="birthday"/>
+        <p id="birthday">Birthday</p>
+    </div>
+</div>
+
+</div>
+</div>
+
+<div class="navigateProfile">
+    <a href="profile.html">Profile Informations</a>
+    <a href="" id="historyBtn">Booking History</a>
+    <a href="/about.html#subscribe">Newsletter Subscription</a>
+    <a href="/">Manage notifications</a>
+</div>
+</div>
+
+<div class="ProfileForm" id="profileForm">
+    <div class="infoForm">
+    <form id="infoForm">
+        <h2>Personal Information</h2>
+
+        <label for="name">Name:</label>
+        <input type="text" name="Name" id="profileFullname"  readonly>
+
+        <label>Date of Birth</label>
+        <input type="date" placeholder="Date of birth" id="profileDate">
+
+        <label>Phone</label>
+        <input type="number" placeholder="Phone number" id="profileNumber">
+
+        <label>Location</label>
+        <input type="text" placeholder="Enter Location"  id="profileLocation">
+
+        <p id="infoFormError"></p>
+
+        <input type="submit" value="Save" id="infoSubmit">
+    </form>
+    </div>
+
+
+    <div class="securityForm">
+    <form id="securityForm">
+
+        <h2>Security</h2>
+
+        <label for="email">Email Address</label>
+        <input type="email" placeholder="Enter email" id="securityEmail">
+
+        <label for="securityPassword">Password</label>
+        <input type="password" placeholder="Enter your password" id="securityPassword">
+
+        <label for="confirmPassword">Confirm Password</label>
+        <input type="password" placeholder="Confirm Password" id="securityPassword2">
+
+        <p id="securityError"></p>
+
+        <input type="submit" value="Save" id="securitySubmit">
+    </form>
+</div>
+
+</div>
+
+<div class="table" id="profileTable">
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Travel</th>
+                <th>Amount</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td id="td1"></td>
+                <td id="td2"></td>
+                <td id="td3"></td>
+                <td id="td4"></td>
+            </tr>
+
+        </tbody>
+    </table>
+</div>
+
+</div>
+
+
+<!---footer section---->
+ <footer>
+    <div class="footerDiv" id="footerDiv">
+    <div class="div1">
+        <label for="Location">Location</label>
+        <select name="Language" id="language">
+              <option value="Location" disabled selected>Location</option>
+            <option value="LONDON">LONDON(UK)</option>
+              <option value="NIGERIA(NG)">NIGERIA(NG)</option>
+        </select>
+
+     <label for="currency">Currency</label>
+        <select name="currency" id="currency">
+            <option value="Currency" disabled selected>Currency</option>
+            <option value="US DOLLAR($)">US DOLLAR($)</option>
+            <option value="NAIRA($)">NAIRA($)</option>
+        </select>
+
+    </div>
+
+    <div class="div2">
+        <h5>Comapany</h5>
+        <a href="/">About Us</a>
+        <a href="/">Blog</a>
+        <a href="/">Press Room</a>
+        <a href="/">Careers</a>
+
+
+    </div>
+
+    <div class="div3">
+          <h5>Help</h5>
+        <a href="/">Contact Us</a>
+        <a href="/">FaQs</a>
+        <a href="/">Terms and Conditions</a>
+        <a href="/">Privacy Policy</a>
+        <a href="/">Sitemap</a>
+    </div>
+
+    <div class="div4">
+        <h5>Payment methods possible</h5>
+        <div class="payment_options">
+            <img src="./assets/images/mastercard.png" alt="mastercard">
+            <img src="./assets/images/bitpay.png" alt="bitpay" >
+            <img src="./assets/images/visa.png" alt="visa" >
+            <img src="./assets/images/americanexpress.png" alt="Express">
+            <img src="./assets/images/discover.png" alt="discover" >
+            <img src="./assets/images/sofort.png" alt="sofort" >
+            <img src="./assets/images/gpay.png" alt="gpay">
+            <img src="./assets/images/applepay.png" alt="applepay" >
+            <img src="./assets/images/paypal.png" alt="paypal">
+            <img src="./assets/images/maestro.png" alt="maestro">
+        </div>
+        <h5>Company</h5>
+        <a href="/">Become a Tour guide for Us</a>
+
+    </div>
+    </div>
+<div class="copyright">
+    <div class="copyrightText">
+<p>&copy; Copyright 2025 Tour Guide. Peter-Lee😎 All Rights Reserved</p>
+    </div>
+
+    <div class="social_Icons">
+        <img src="./assets/images/facebook.png" alt="facebook" >
+        <img src="./assets/images/twitter.png" alt="twitter">
+        <img src="./assets/images/instagram.png" alt="instagram" >
+        <img src="./assets/images/pinterest.png" alt="pinterest">
+
+    </div>
+</div>
+ </footer>
+</div>
+    
+<!---signin form--->
+<div class="signin" id="signinForm">
+                <div class="login-form">
+                    <div class="infoText">
+                    <h1>Login into your account</h1>
+                   <i class="fa-regular fa-x" id="closeBtn"></i>
+                    </div>
+                    <form action="" id="loginForm">
+                        <input type="email" placeholder="Enter your email address" id="email-input" >
+                        <input type="password" placeholder="Enter your password" id="password-input">
+                      
+                            <p id="error-signin"></p>
+                      
+                        <input id="submitSignin" type="submit" value="Sign in">
+
+                        <button class="google-signin">
+                            <img src="./assets/images/google.png" alt="google">
+                            <p>Sign in with google</p>
+                        </button>
+
+                        <button class="facebook-signin">
+                            <img src="./assets/images/facebook.png" alt="facebook">
+                            <p>Sign in with facebook</p>
+                        </button>
+
+                        <div class="redirect-login">
+                            <p>Don't have an account?</p>
+                            <a href="" id="signUpLink">Sign up</a>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+
+
+            <!-- sign up form -->
+            <div class="signup" id="signupForm">
+                <div class="register-form">
+                     <div class="infoText">
+                    <h1>Create an account</h1>
+                   <i class="fa-regular fa-x" id="closeBtn2"> </i>
+                    </div>
+                    <form action="" id="registerForm">
+                        <input type="text" placeholder="Enter Your firstname" id="firstname-input">
+                        <input type="text" placeholder="Enter your lastname" id="lastname-input">
+                        <input type="email" placeholder="Enter your email address" id="email-signup">
+                        <input type="password" placeholder="Enter your password" id="password-signup">
+                        <input id="submitSignup" type="submit" value="Sign Up">
+                               <p id="error-signup"></p>
+
+                        <button class="google-signup">
+                            <img src="./assets/images/google.png" alt="google">
+                            <p>Sign up with google</p>
+                        </button>
+
+                        <button class="facebook-signup">
+                            <img src="./assets/images/facebook.png" alt="facebook">
+                            <p>Sign up with facebook</p>
+                        </button>
+
+                        <div class="redirect-signup">
+                            <p>Already have an account?</p>
+                            <a href="" id="signinLink">Log in</a>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+
+
+
+    <script src="./js/profile.js" ></script>
+</body>
+</html>
